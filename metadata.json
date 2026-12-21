@@ -1,0 +1,6 @@
+{
+  "name": "Pertanggungjawaban Pengajar",
+  "description": "Aplikasi web untuk menyusun dokumen pertanggungjawaban pengajar (CV, data kegiatan, 6 foto 4:3, dan halaman materi landscape) dalam format Word dan PDF langsung di browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
